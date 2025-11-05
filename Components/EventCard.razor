@@ -1,0 +1,57 @@
+@using System
+
+<div class="event-card">
+    <div class="card">
+        <div class="card-body">
+            <h5 class="card-title">@EventName</h5>
+            <div class="card-text">
+                <div class="event-info">
+                    <i class="bi bi-calendar"></i>
+                    <span>@EventDate.ToShortDateString()</span>
+                </div>
+                <div class="event-info">
+                    <i class="bi bi-geo-alt"></i>
+                    <span>@Location</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@code {
+    [Parameter]
+    public string EventName { get; set; } = "";
+
+    [Parameter]
+    public DateTime EventDate { get; set; }
+
+    [Parameter]
+    public string Location { get; set; } = "";
+}
+
+<style>
+    .event-card {
+        margin-bottom: 1rem;
+    }
+
+    .event-card .card {
+        border-radius: 8px;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        transition: transform 0.2s ease;
+    }
+
+    .event-card .card:hover {
+        transform: translateY(-2px);
+    }
+
+    .event-info {
+        display: flex;
+        align-items: center;
+        margin-top: 0.5rem;
+    }
+
+    .event-info i {
+        margin-right: 0.5rem;
+        color: #666;
+    }
+</style>

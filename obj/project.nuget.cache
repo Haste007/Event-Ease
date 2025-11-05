@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "JhT5NeiqI2A=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\umair\\learning\\CourseraProj\\CourseraProj.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\umair\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.0-rc.2.25502.107\\microsoft.aspnetcore.app.internal.assets.10.0.0-rc.2.25502.107.nupkg.sha512"
+  ],
+  "logs": []
+}

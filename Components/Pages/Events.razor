@@ -1,0 +1,32 @@
+@page "/events"
+@using CourseraProj.Models
+@using CourseraProj.Services
+@using Microsoft.AspNetCore.Components.Web
+@inject EventService EventService
+
+<PageTitle>Events</PageTitle>
+
+<h1>Upcoming Events</h1>
+
+<div class="row">
+    @foreach (var evt in events)
+    {
+        <div class="col-md-4">
+            <a href="/events/@evt.Id" class="text-decoration-none">
+                <EventCard 
+                    EventName="@evt.Name"
+                    EventDate="@evt.Date"
+                    Location="@evt.Location" />
+            </a>
+        </div>
+    }
+</div>
+
+@code {
+    private List<Event> events = new();
+
+    protected override void OnInitialized()
+    {
+        events = EventService.GetAllEvents();
+    }
+}
